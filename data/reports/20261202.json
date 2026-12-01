@@ -1,0 +1,1487 @@
+{
+  "date": "20261202",
+  "predictions": [
+    {
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "market": "less than 10.5 corners",
+      "score": 169.15,
+      "confidence": 81.94,
+      "prediction": 138.6,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "9/9",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "7/8",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+19.0)",
+        "home + away agreement (+11.9)",
+        "Team season rates estimate 9.50 total; supports Under 10.5 (+17.4)."
+      ],
+      "penalties": [],
+      "rank": 1,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "market": "more than 2.5 goals",
+      "score": 166.21,
+      "confidence": 78.93,
+      "prediction": 131.19,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "7/9",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "10/10",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "9",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "home + away agreement (+11.2)",
+        "both teams no-clean-sheet tendencies → over goals (+6.5)",
+        "Team season rates estimate 3.54 total; supports Over 2.5 (+22.3)."
+      ],
+      "penalties": [],
+      "rank": 2,
+      "league": {
+        "id": 140,
+        "name": "La Liga"
+      }
+    },
+    {
+      "home": "Real Sociedad",
+      "away": "Real Madrid",
+      "market": "both teams scoring",
+      "score": 145.99,
+      "confidence": 74.81,
+      "prediction": 109.21,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "6/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "8/10",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "9",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "home + away agreement (+11.9)",
+        "both teams no clean sheet → BTTS (+18.5)"
+      ],
+      "penalties": [],
+      "rank": 3,
+      "league": {
+        "id": 140,
+        "name": "La Liga"
+      }
+    },
+    {
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig",
+      "market": "more than 2.5 goals",
+      "score": 145.06,
+      "confidence": 78.28,
+      "prediction": 113.55,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "6/8",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "6/6",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "6/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+17.8)",
+        "home + away agreement (+10.4)",
+        "Team season rates estimate 5.00 total; supports Over 2.5 (+9.0)."
+      ],
+      "penalties": [],
+      "rank": 4,
+      "league": {
+        "id": 81,
+        "name": "DFB Pokal"
+      }
+    },
+    {
+      "home": "Barcelona",
+      "away": "Atletico Madrid",
+      "market": "more than 2.5 goals",
+      "score": 133.81,
+      "confidence": 84.94,
+      "prediction": 113.66,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "6/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+17.8)",
+        "Team season rates estimate 4.04 total; supports Over 2.5 (+32.0)."
+      ],
+      "penalties": [],
+      "rank": 5,
+      "league": {
+        "id": 140,
+        "name": "La Liga"
+      }
+    },
+    {
+      "home": "Manchester City",
+      "away": "Leeds",
+      "market": "less than 10.5 corners",
+      "score": 131.22,
+      "confidence": 75.18,
+      "prediction": 98.65,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "9/10",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "5/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "home + away agreement (+9.4)",
+        "Team season rates estimate 10.50 total; supports Under 10.5 (+2.5)."
+      ],
+      "penalties": [],
+      "rank": 6,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "VfL Bochum",
+      "away": "FC Augsburg",
+      "market": "less than 4.5 cards",
+      "score": 129.66,
+      "confidence": 73.9,
+      "prediction": 95.82,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "4/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "8/10",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+17.9)",
+        "home + away agreement (+9.8)",
+        "Team season rates estimate 4.50 total; supports Under 4.5 (+0.8)."
+      ],
+      "penalties": [],
+      "rank": 7,
+      "league": {
+        "id": 81,
+        "name": "DFB Pokal"
+      }
+    },
+    {
+      "home": "AD Ceuta FC",
+      "away": "Cadiz",
+      "market": "more than 2.5 goals",
+      "score": 126.71,
+      "confidence": 74.01,
+      "prediction": 93.78,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "7/9",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "6/7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "home + away agreement (+11.2)",
+        "Team season rates estimate 3.50 total; supports Over 2.5 (+2.1)."
+      ],
+      "penalties": [],
+      "rank": 8,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    },
+    {
+      "home": "Newcastle",
+      "away": "Manchester United",
+      "market": "less than 10.5 corners",
+      "score": 118.71,
+      "confidence": 71.11,
+      "prediction": 84.41,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "4/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "8/10",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "5/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.1)",
+        "home + away agreement (+9.8)",
+        "Team season rates estimate 10.58 total; supports Under 10.5 (+1.3)."
+      ],
+      "penalties": [],
+      "rank": 9,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Hull City",
+      "away": "Nottingham Forest",
+      "market": "less than 10.5 corners",
+      "score": 117.78,
+      "confidence": 78.57,
+      "prediction": 92.54,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "Team season rates estimate 8.25 total; supports Under 10.5 (+34.8)."
+      ],
+      "penalties": [],
+      "rank": 10,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Fortuna Sittard",
+      "away": "Twente",
+      "market": "both teams scoring",
+      "score": 113.08,
+      "confidence": 78.57,
+      "prediction": 88.85,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "both"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "11",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "5",
+          "team": "away"
+        },
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "6/8",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "7/9",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "both teams no clean sheet → BTTS (+23.4)",
+        "both teams first to score patterns → BTTS (+6.7)"
+      ],
+      "penalties": [],
+      "rank": 11,
+      "league": {
+        "id": 90,
+        "name": "KNVB Beker"
+      }
+    },
+    {
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig",
+      "market": "RB Leipzig no clean sheet",
+      "score": 109.99,
+      "confidence": 84.99,
+      "prediction": 93.48,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "6",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "8",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "4/5",
+          "team": "home"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+19.1)",
+        "opponent first to score supports no clean sheet (+9.8)"
+      ],
+      "penalties": [],
+      "rank": 12,
+      "league": {
+        "id": 81,
+        "name": "DFB Pokal"
+      }
+    },
+    {
+      "home": "Fortuna Sittard",
+      "away": "Twente",
+      "market": "less than 4.5 cards",
+      "score": 108.89,
+      "confidence": 85.32,
+      "prediction": 92.91,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "6/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+20.6)",
+        "Referee averages below 4 cards/game; supports Under 4.5 (+5.0)."
+      ],
+      "penalties": [],
+      "rank": 13,
+      "league": {
+        "id": 90,
+        "name": "KNVB Beker"
+      }
+    },
+    {
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "market": "Liverpool first to score",
+      "score": 108.61,
+      "confidence": 82.74,
+      "prediction": 89.86,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "7/8",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "8",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+19.0)",
+        "opponent no clean sheet supports scoring first (+12.9)"
+      ],
+      "penalties": [],
+      "rank": 14,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "market": "both teams scoring",
+      "score": 106.42,
+      "confidence": 80.27,
+      "prediction": 85.42,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "5/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "5/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "6",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "both teams no clean sheet → BTTS (+18.5)"
+      ],
+      "penalties": [],
+      "rank": 15,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Brentford",
+      "away": "Arsenal",
+      "market": "Arsenal first to score",
+      "score": 105.1,
+      "confidence": 79.35,
+      "prediction": 83.4,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "5/6",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "9/10",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "10",
+          "team": "home"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "opponent no clean sheet supports scoring first (+14.0)"
+      ],
+      "penalties": [],
+      "rank": 16,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "market": "both teams scoring",
+      "score": 104.21,
+      "confidence": 73.24,
+      "prediction": 76.33,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "5/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "4",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "6",
+          "team": "away"
+        },
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "5/7",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "both teams no clean sheet → BTTS (+21.1)",
+        "both teams first to score patterns → BTTS (+6.1)"
+      ],
+      "penalties": [],
+      "rank": 17,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "market": "more than 4.5 cards",
+      "score": 103.96,
+      "confidence": 84.45,
+      "prediction": 87.79,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "5/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+12.9)",
+        "Team season rates estimate 5.42 total; supports Over 4.5 (+15.5)."
+      ],
+      "penalties": [
+        "Referee averages conflict with Over 4.5 (5.2 penalty; averages 3.29 and 3.98)."
+      ],
+      "rank": 18,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Brentford",
+      "away": "Arsenal",
+      "market": "Arsenal no losses",
+      "score": 103.94,
+      "confidence": 86.42,
+      "prediction": 89.82,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "6",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "10",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+19.1)"
+      ],
+      "penalties": [],
+      "rank": 19,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Manchester City",
+      "away": "Leeds",
+      "market": "more than 2.5 goals",
+      "score": 102.68,
+      "confidence": 76.35,
+      "prediction": 78.39,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "6/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "11",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "12",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+17.8)",
+        "both teams no-clean-sheet tendencies → over goals (+11.3)",
+        "Team season rates estimate 2.75 total; supports Over 2.5 (+2.2)."
+      ],
+      "penalties": [],
+      "rank": 20,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Brentford",
+      "away": "Arsenal",
+      "market": "less than 4.5 cards",
+      "score": 101.65,
+      "confidence": 75.0,
+      "prediction": 76.24,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "5/6",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "8/10",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "Team season rates estimate 4.00 total; supports Under 4.5 (+15.5).",
+        "Referee averages below 4 cards/game; supports Under 4.5 (+1.2)."
+      ],
+      "penalties": [],
+      "rank": 21,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "market": "Liverpool no losses",
+      "score": 98.51,
+      "confidence": 85.3,
+      "prediction": 84.03,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "4",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "13",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+15.9)"
+      ],
+      "penalties": [],
+      "rank": 22,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Mirandes",
+      "away": "Leganes",
+      "market": "Leganes no losses",
+      "score": 98.51,
+      "confidence": 85.3,
+      "prediction": 84.03,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "4",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "13",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+15.9)"
+      ],
+      "penalties": [],
+      "rank": 23,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    },
+    {
+      "home": "Bayer Leverkusen",
+      "away": "RB Leipzig",
+      "market": "both teams scoring",
+      "score": 94.61,
+      "confidence": 82.57,
+      "prediction": 78.12,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "6/6",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "6/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+17.8)"
+      ],
+      "penalties": [],
+      "rank": 24,
+      "league": {
+        "id": 81,
+        "name": "DFB Pokal"
+      }
+    },
+    {
+      "home": "Mirandes",
+      "away": "Leganes",
+      "market": "more than 4.5 cards",
+      "score": 93.79,
+      "confidence": 82.69,
+      "prediction": 77.56,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "5/6",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "8/8",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+10.9)",
+        "Team season rates estimate 8.00 total; supports Over 4.5 (+4.8)."
+      ],
+      "penalties": [],
+      "rank": 25,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    },
+    {
+      "home": "Como",
+      "away": "Cremonese",
+      "market": "Cremonese no clean sheet",
+      "score": 93.59,
+      "confidence": 78.69,
+      "prediction": 73.65,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "4",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "5/6",
+          "team": "home"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+15.9)",
+        "opponent first to score supports no clean sheet (+10.9)"
+      ],
+      "penalties": [],
+      "rank": 26,
+      "league": {
+        "id": 137,
+        "name": "Coppa Italia"
+      }
+    },
+    {
+      "home": "Heerenveen",
+      "away": "De Treffers",
+      "market": "less than 4.5 cards",
+      "score": 92.61,
+      "confidence": 81.7,
+      "prediction": 75.66,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "7/8",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+12.7)"
+      ],
+      "penalties": [],
+      "rank": 27,
+      "league": {
+        "id": 90,
+        "name": "KNVB Beker"
+      }
+    },
+    {
+      "home": "Rayo Majadahonda",
+      "away": "Mallorca",
+      "market": "less than 2.5 goals",
+      "score": 92.25,
+      "confidence": 72.22,
+      "prediction": 66.62,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 2.5 goals",
+          "value": "6/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 2.5 goals",
+          "value": "5/7",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "No goals conceded",
+          "value": "3",
+          "team": "away"
+        },
+        {
+          "section": "general",
+          "name": "No goals scored",
+          "value": "4",
+          "team": "home"
+        }
+      ],
+      "bonuses": [
+        "home + away agreement (+9.4)",
+        "away clean-sheet + home no-scoring tendencies → under goals (+18.5)",
+        "Team season rates estimate 2.50 total; supports Under 2.5 (+0.5)."
+      ],
+      "penalties": [],
+      "rank": 28,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    },
+    {
+      "home": "Brentford",
+      "away": "Arsenal",
+      "market": "both teams scoring",
+      "score": 92.21,
+      "confidence": 71.43,
+      "prediction": 65.87,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "both teams no clean sheet → BTTS (+18.5)"
+      ],
+      "penalties": [],
+      "rank": 29,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Barcelona",
+      "away": "Atletico Madrid",
+      "market": "Barcelona no clean sheet",
+      "score": 89.83,
+      "confidence": 77.03,
+      "prediction": 69.19,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "4",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "4",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "6/7",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+15.9)",
+        "opponent first to score supports no clean sheet (+10.6)"
+      ],
+      "penalties": [],
+      "rank": 30,
+      "league": {
+        "id": 140,
+        "name": "La Liga"
+      }
+    },
+    {
+      "home": "Minerul Lupeni",
+      "away": "FC Botosani",
+      "market": "less than 4.5 cards",
+      "score": 87.72,
+      "confidence": 82.17,
+      "prediction": 72.07,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "4/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+9.8)"
+      ],
+      "penalties": [],
+      "rank": 31,
+      "league": {
+        "id": 285,
+        "name": "Cupa României"
+      }
+    },
+    {
+      "home": "Cultural Leonesa",
+      "away": "Castellón",
+      "market": "more than 4.5 cards",
+      "score": 87.24,
+      "confidence": 80.03,
+      "prediction": 69.81,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "5/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+11.9)",
+        "Team season rates estimate 5.00 total; supports Over 4.5 (+0.7)."
+      ],
+      "penalties": [],
+      "rank": 32,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    },
+    {
+      "home": "1. FC Kaiserslautern",
+      "away": "SC Freiburg",
+      "market": "less than 4.5 cards",
+      "score": 86.68,
+      "confidence": 79.17,
+      "prediction": 68.62,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "9/10",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+17.9)"
+      ],
+      "penalties": [
+        "Team season rates estimate 6.50 total; conflicts with Under 4.5 (-6.6).",
+        "Referee averages conflict with Under 4.5 (2.4 penalty; averages 4.03 and 4.21)."
+      ],
+      "rank": 33,
+      "league": {
+        "id": 81,
+        "name": "DFB Pokal"
+      }
+    },
+    {
+      "home": "Eldense",
+      "away": "Tenerife",
+      "market": "less than 10.5 corners",
+      "score": 82.94,
+      "confidence": 78.57,
+      "prediction": 65.17,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "4/5",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)"
+      ],
+      "penalties": [],
+      "rank": 34,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    },
+    {
+      "home": "Cultural Leonesa",
+      "away": "Castellón",
+      "market": "less than 2.5 goals",
+      "score": 82.69,
+      "confidence": 79.6,
+      "prediction": 65.82,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 2.5 goals",
+          "value": "6/6",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 2.5 goals",
+          "value": "4/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+9.8)",
+        "Team season rates estimate 2.00 total; supports Under 2.5 (+2.1)."
+      ],
+      "penalties": [],
+      "rank": 35,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    }
+  ],
+  "worth_watching": {
+    "Bayer Leverkusen - RB Leipzig": {
+      "league": {
+        "id": 81,
+        "name": "DFB Pokal"
+      },
+      "odds": {
+        "home_win": 1.95,
+        "draw": 3.8,
+        "away_win": 3.5
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "high",
+        "red_card_probability": "medium",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Chelsea - Crystal Palace": {
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      },
+      "odds": {
+        "home_win": 1.57,
+        "draw": 4.5,
+        "away_win": 5.0
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "medium",
+        "red_card_probability": "medium",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Liverpool - Sunderland": {
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      },
+      "odds": {
+        "home_win": 1.3,
+        "draw": 5.5,
+        "away_win": 10.0
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "high",
+        "red_card_probability": "medium",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Manchester City - Leeds": {
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      },
+      "odds": {
+        "home_win": 1.62,
+        "draw": 4.2,
+        "away_win": 5.0
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "low",
+        "red_card_probability": "low",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Eintracht Frankfurt - Borussia Dortmund": {
+      "league": {
+        "id": 81,
+        "name": "DFB Pokal"
+      },
+      "odds": {
+        "home_win": 3.3,
+        "draw": 3.9,
+        "away_win": 1.95
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "high",
+        "red_card_probability": "low",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Barcelona - Atletico Madrid": {
+      "league": {
+        "id": 140,
+        "name": "La Liga"
+      },
+      "odds": {
+        "home_win": 1.4,
+        "draw": 5.75,
+        "away_win": 6.25
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "low",
+        "red_card_probability": "low",
+        "high_yellow_card_tendency": false
+      }
+    }
+  },
+  "ai_pick": "### Bournemouth - Brighton\n\n1. Less than 10.5 corners\n\n### Real Sociedad - Real Madrid\n\n2. More than 2.5 goals\n\n3. Both teams scoring\n\n### Bayer Leverkusen - RB Leipzig\n\n4. More than 2.5 goals\n\n### Barcelona - Atletico Madrid\n\n5. More than 2.5 goals\n\n### Manchester City - Leeds\n\n6. Less than 10.5 corners\n\n### Fortuna Sittard - Twente\n\n7. Both teams scoring\n\n### Hull City - Nottingham Forest\n\n8. Less than 10.5 corners\n\n### Liverpool - Sunderland\n\n9. Liverpool first to score\n\n### Brentford - Arsenal\n\n10. Arsenal no losses"
+}
