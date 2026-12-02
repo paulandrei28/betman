@@ -1,0 +1,324 @@
+{
+  "date": "20261203",
+  "predictions": [
+    {
+      "home": "Ajax",
+      "away": "Den Bosch",
+      "market": "less than 4.5 cards",
+      "score": 161.03,
+      "confidence": 86.66,
+      "prediction": 139.55,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "9/9",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+19.4)",
+        "home + away agreement (+14.0)"
+      ],
+      "penalties": [],
+      "rank": 1,
+      "league": {
+        "id": 90,
+        "name": "KNVB Beker"
+      }
+    },
+    {
+      "home": "Juventus",
+      "away": "Sassuolo",
+      "market": "less than 4.5 cards",
+      "score": 145.61,
+      "confidence": 81.69,
+      "prediction": 118.95,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "8/9",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+19.4)",
+        "home + away agreement (+11.9)"
+      ],
+      "penalties": [],
+      "rank": 2,
+      "league": {
+        "id": 137,
+        "name": "Coppa Italia"
+      }
+    },
+    {
+      "home": "Ajax",
+      "away": "Den Bosch",
+      "market": "Ajax no losses",
+      "score": 119.57,
+      "confidence": 90.56,
+      "prediction": 108.28,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "9",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "14",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+22.5)"
+      ],
+      "penalties": [],
+      "rank": 3,
+      "league": {
+        "id": 90,
+        "name": "KNVB Beker"
+      }
+    },
+    {
+      "home": "Ajax",
+      "away": "Den Bosch",
+      "market": "Ajax first to score",
+      "score": 117.86,
+      "confidence": 83.24,
+      "prediction": 98.11,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "9/9",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "5/6",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "14",
+          "team": "away"
+        },
+        {
+          "section": "general",
+          "name": "First half winner",
+          "value": "5/7",
+          "team": "home"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "opponent no clean sheet supports scoring first (+15.7)",
+        "first to score + first-half winner (+6.1)"
+      ],
+      "penalties": [],
+      "rank": 4,
+      "league": {
+        "id": 90,
+        "name": "KNVB Beker"
+      }
+    },
+    {
+      "home": "Sporting Lieşti",
+      "away": "Chindia Targoviste",
+      "market": "more than 2.5 goals",
+      "score": 96.96,
+      "confidence": 87.95,
+      "prediction": 85.27,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "8/8",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+12.9)"
+      ],
+      "penalties": [],
+      "rank": 5,
+      "league": {
+        "id": 285,
+        "name": "Cupa României"
+      }
+    },
+    {
+      "home": "Roda",
+      "away": "RKAV Volendam",
+      "market": "less than 4.5 cards",
+      "score": 91.74,
+      "confidence": 83.66,
+      "prediction": 76.76,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/9",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "5/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+12.9)"
+      ],
+      "penalties": [],
+      "rank": 6,
+      "league": {
+        "id": 90,
+        "name": "KNVB Beker"
+      }
+    },
+    {
+      "home": "FC Bacau",
+      "away": "FC Voluntari",
+      "market": "both teams scoring",
+      "score": 89.37,
+      "confidence": 82.74,
+      "prediction": 73.94,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "7/8",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+12.7)"
+      ],
+      "penalties": [],
+      "rank": 7,
+      "league": {
+        "id": 285,
+        "name": "Cupa României"
+      }
+    },
+    {
+      "home": "FC Bacau",
+      "away": "FC Voluntari",
+      "market": "less than 4.5 cards",
+      "score": 84.95,
+      "confidence": 81.25,
+      "prediction": 69.02,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/6",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "5/6",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+10.9)"
+      ],
+      "penalties": [],
+      "rank": 8,
+      "league": {
+        "id": 285,
+        "name": "Cupa României"
+      }
+    },
+    {
+      "home": "Sporting Lieşti",
+      "away": "Chindia Targoviste",
+      "market": "less than 4.5 cards",
+      "score": 82.93,
+      "confidence": 78.47,
+      "prediction": 65.08,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "5/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/8",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+9.4)"
+      ],
+      "penalties": [],
+      "rank": 9,
+      "league": {
+        "id": 285,
+        "name": "Cupa României"
+      }
+    }
+  ],
+  "worth_watching": {},
+  "ai_pick": "### Ajax - Den Bosch\n\n1. Less than 4.5 cards\n2. Ajax no losses\n3. Ajax first to score\n\n### Juventus - Sassuolo\n\n4. Less than 4.5 cards\n\n### Sporting Lieşti - Chindia Targoviste\n\n5. More than 2.5 goals\n\n### Roda - RKAV Volendam\n\n6. Less than 4.5 cards\n\n### FC Bacau - FC Voluntari\n\n7. Both teams scoring"
+}
