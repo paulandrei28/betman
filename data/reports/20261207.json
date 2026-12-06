@@ -1,0 +1,525 @@
+{
+  "date": "20261207",
+  "predictions": [
+    {
+      "home": "Sevilla",
+      "away": "Malaga",
+      "market": "less than 10.5 corners",
+      "score": 171.72,
+      "confidence": 79.89,
+      "prediction": 137.19,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "7/9",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "8/9",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+19.4)",
+        "home + away agreement (+11.2)",
+        "Team season rates estimate 8.71 total; supports Under 10.5 (+28.7)."
+      ],
+      "penalties": [],
+      "rank": 1,
+      "league": {
+        "id": 140,
+        "name": "La Liga"
+      }
+    },
+    {
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "market": "less than 10.5 corners",
+      "score": 160.73,
+      "confidence": 75.66,
+      "prediction": 121.61,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/6",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "6/8",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "8/9",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "home + away agreement (+10.4)",
+        "Team season rates estimate 8.62 total; supports Under 10.5 (+30.1)."
+      ],
+      "penalties": [],
+      "rank": 2,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "market": "less than 10.5 corners",
+      "score": 128.17,
+      "confidence": 78.88,
+      "prediction": 101.11,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "7/9",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+11.2)",
+        "Team season rates estimate 7.38 total; supports Under 10.5 (+44.6)."
+      ],
+      "penalties": [],
+      "rank": 3,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Cordoba",
+      "away": "Las Palmas",
+      "market": "more than 4.5 cards",
+      "score": 121.7,
+      "confidence": 82.17,
+      "prediction": 100.0,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "4/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+9.8)",
+        "Team season rates estimate 6.56 total; supports Over 4.5 (+34.0)."
+      ],
+      "penalties": [],
+      "rank": 4,
+      "league": {
+        "id": 141,
+        "name": "Segunda División"
+      }
+    },
+    {
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "market": "less than 4.5 cards",
+      "score": 118.65,
+      "confidence": 80.92,
+      "prediction": 96.01,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/9",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "7/8",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+12.7)",
+        "Team season rates estimate 3.46 total; supports Under 4.5 (+27.9)."
+      ],
+      "penalties": [],
+      "rank": 5,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Sepsi OSK Sfantu Gheorghe",
+      "away": "Corvinul Hunedoara",
+      "market": "less than 4.5 cards",
+      "score": 113.68,
+      "confidence": 83.96,
+      "prediction": 95.45,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/8",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+11.9)",
+        "Team season rates estimate 3.76 total; supports Under 4.5 (+21.0)."
+      ],
+      "penalties": [],
+      "rank": 6,
+      "league": {
+        "id": 283,
+        "name": "Liga I"
+      }
+    },
+    {
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "market": "both teams scoring",
+      "score": 106.48,
+      "confidence": 72.11,
+      "prediction": 76.78,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "7/9",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "9",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "8",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "both teams no clean sheet → BTTS (+28.7)"
+      ],
+      "penalties": [],
+      "rank": 7,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Kasımpaşa",
+      "away": "Göztepe",
+      "market": "more than 2.5 goals",
+      "score": 102.19,
+      "confidence": 76.41,
+      "prediction": 78.08,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "5/6",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "6/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "6/8",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "8/10",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "both teams first-score tendencies → over goals (+7.3)",
+        "Team season rates estimate 3.04 total; supports Over 2.5 (+10.2)."
+      ],
+      "penalties": [],
+      "rank": 8,
+      "league": {
+        "id": 203,
+        "name": "Süper Lig"
+      }
+    },
+    {
+      "home": "Rodez",
+      "away": "Reims",
+      "market": "less than 4.5 cards",
+      "score": 101.88,
+      "confidence": 73.87,
+      "prediction": 75.26,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "7/9",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+11.2)",
+        "Team season rates estimate 3.77 total; supports Under 4.5 (+20.9).",
+        "Referee averages below 4 cards/game; supports Under 4.5 (+0.4)."
+      ],
+      "penalties": [],
+      "rank": 9,
+      "league": {
+        "id": 62,
+        "name": "Ligue 2"
+      }
+    },
+    {
+      "home": "Kasımpaşa",
+      "away": "Göztepe",
+      "market": "less than 10.5 corners",
+      "score": 98.9,
+      "confidence": 74.7,
+      "prediction": 73.88,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "4/5",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "6/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "Team season rates estimate 9.38 total; supports Under 10.5 (+19.1)."
+      ],
+      "penalties": [],
+      "rank": 10,
+      "league": {
+        "id": 203,
+        "name": "Süper Lig"
+      }
+    },
+    {
+      "home": "Sevilla",
+      "away": "Malaga",
+      "market": "Sevilla first to score",
+      "score": 98.88,
+      "confidence": 75.9,
+      "prediction": 75.05,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "5/7",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "5/5",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "5",
+          "team": "away"
+        },
+        {
+          "section": "general",
+          "name": "First half winner",
+          "value": "5/7",
+          "team": "home"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.1)",
+        "opponent no clean sheet supports scoring first (+11.7)",
+        "first to score + first-half winner (+6.1)"
+      ],
+      "penalties": [],
+      "rank": 11,
+      "league": {
+        "id": 140,
+        "name": "La Liga"
+      }
+    },
+    {
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "market": "Fiorentina no clean sheet",
+      "score": 86.75,
+      "confidence": 81.47,
+      "prediction": 70.67,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "9",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+13.9)"
+      ],
+      "penalties": [],
+      "rank": 12,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Guiseley AFC",
+      "away": "Notts County",
+      "market": "less than 4.5 cards",
+      "score": 82.41,
+      "confidence": 80.27,
+      "prediction": 66.15,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "5/6",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+10.9)"
+      ],
+      "penalties": [],
+      "rank": 13,
+      "league": {
+        "id": 45,
+        "name": "FA Cup"
+      }
+    }
+  ],
+  "worth_watching": {
+    "Dinamo Bucuresti - Oţelul": {
+      "league": {
+        "id": 283,
+        "name": "Liga I"
+      },
+      "odds": {
+        "home_win": 1.48,
+        "draw": 3.8,
+        "away_win": 5.75
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "low",
+        "red_card_probability": "medium",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Sevilla - Malaga": {
+      "league": {
+        "id": 140,
+        "name": "La Liga"
+      },
+      "odds": {
+        "home_win": 1.42,
+        "draw": 4.5,
+        "away_win": 7.5
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "insufficient_data",
+        "red_card_probability": "insufficient_data",
+        "high_yellow_card_tendency": null
+      }
+    }
+  },
+  "ai_pick": "### Sevilla - Malaga\n\n1. Less than 10.5 corners  \n2. Sevilla first to score\n\n### Fiorentina - Cagliari\n\n3. Less than 10.5 corners  \n4. Both teams scoring\n\n### Venezia - Sassuolo\n\n5. Less than 10.5 corners  \n6. Less than 4.5 cards\n\n### Cordoba - Las Palmas\n\n7. More than 4.5 cards\n\n### Sepsi OSK Sfantu Gheorghe - Corvinul Hunedoara\n\n8. Less than 4.5 cards\n\n### Kasımpaşa - Göztepe\n\n9. More than 2.5 goals  \n10. Less than 10.5 corners"
+}
