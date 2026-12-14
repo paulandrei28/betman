@@ -1,0 +1,89 @@
+{
+  "date": "20261215",
+  "predictions": [
+    {
+      "home": "FC Cartagena",
+      "away": "Sevilla",
+      "market": "less than 10.5 corners",
+      "score": 95.09,
+      "confidence": 87.35,
+      "prediction": 83.06,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "7/7",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+12.9)"
+      ],
+      "penalties": [],
+      "rank": 1,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    },
+    {
+      "home": "Europa Fc",
+      "away": "Malaga",
+      "market": "less than 10.5 corners",
+      "score": 84.95,
+      "confidence": 81.25,
+      "prediction": 69.02,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "6/6",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/6",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+10.9)"
+      ],
+      "penalties": [],
+      "rank": 2,
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      }
+    }
+  ],
+  "worth_watching": {
+    "Zamora - Real Betis": {
+      "league": {
+        "id": 143,
+        "name": "Copa del Rey"
+      },
+      "odds": {
+        "home_win": 7.0,
+        "draw": 4.75,
+        "away_win": 1.39
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "low",
+        "red_card_probability": "high",
+        "high_yellow_card_tendency": false
+      }
+    }
+  },
+  "ai_pick": "### FC Cartagena - Sevilla\n\n1. Less than 10.5 corners\n\n### Europa Fc - Malaga\n\n2. Less than 10.5 corners"
+}
