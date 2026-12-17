@@ -1,0 +1,1064 @@
+{
+  "date": "20261218",
+  "predictions": [
+    {
+      "home": "Telstar",
+      "away": "Willem II",
+      "market": "less than 4.5 cards",
+      "score": 190.01,
+      "confidence": 84.81,
+      "prediction": 161.15,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "7/8",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "7/7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+19.4)",
+        "home + away agreement (+12.7)",
+        "Team season rates estimate 3.00 total; supports Under 4.5 (+37.8)."
+      ],
+      "penalties": [],
+      "rank": 1,
+      "league": {
+        "id": 88,
+        "name": "Eredivisie"
+      }
+    },
+    {
+      "home": "Lecce",
+      "away": "Inter",
+      "market": "less than 4.5 cards",
+      "score": 189.29,
+      "confidence": 86.46,
+      "prediction": 163.66,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/9",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+19.4)",
+        "home + away agreement (+13.4)",
+        "Team season rates estimate 3.40 total; supports Under 4.5 (+29.3)."
+      ],
+      "penalties": [],
+      "rank": 2,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "market": "less than 4.5 cards",
+      "score": 154.46,
+      "confidence": 91.29,
+      "prediction": 141.01,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "9/9",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+23.5)",
+        "Team season rates estimate 2.92 total; supports Under 4.5 (+39.4)."
+      ],
+      "penalties": [
+        "Referee averages conflict with Under 4.5 (3.8 penalty; averages 4.06 and 4.31)."
+      ],
+      "rank": 3,
+      "league": {
+        "id": 78,
+        "name": "Bundesliga"
+      }
+    },
+    {
+      "home": "Antwerp",
+      "away": "OH Leuven",
+      "market": "more than 4.5 cards",
+      "score": 147.76,
+      "confidence": 77.95,
+      "prediction": 115.18,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 4.5 cards",
+          "value": "5/6",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 4.5 cards",
+          "value": "5/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "home + away agreement (+10.9)",
+        "Team season rates estimate 5.29 total; supports Over 4.5 (+13.0)."
+      ],
+      "penalties": [],
+      "rank": 4,
+      "league": {
+        "id": 144,
+        "name": "Jupiler Pro League"
+      }
+    },
+    {
+      "home": "Kasımpaşa",
+      "away": "Fenerbahçe",
+      "market": "less than 10.5 corners",
+      "score": 143.45,
+      "confidence": 74.57,
+      "prediction": 106.97,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "6/6",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "6/8",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+15.5)",
+        "home + away agreement (+9.4)",
+        "Team season rates estimate 9.47 total; supports Under 10.5 (+17.9)."
+      ],
+      "penalties": [],
+      "rank": 5,
+      "league": {
+        "id": 203,
+        "name": "Süper Lig"
+      }
+    },
+    {
+      "home": "Lecce",
+      "away": "Inter",
+      "market": "Inter first to score",
+      "score": 132.1,
+      "confidence": 82.28,
+      "prediction": 108.69,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "7/9",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "10/10",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "First to concede",
+          "value": "7/8",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First half winner",
+          "value": "6/8",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+16.8)",
+        "first to score + opponent first to concede (+19.0)",
+        "opponent no clean sheet supports scoring first (+10.1)",
+        "first to score + first-half winner (+4.1)"
+      ],
+      "penalties": [],
+      "rank": 6,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Frosinone",
+      "away": "Lazio",
+      "market": "Lazio no losses",
+      "score": 129.02,
+      "confidence": 91.17,
+      "prediction": 117.63,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "17",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "9",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Wins",
+          "value": "7",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+22.5)",
+        "no losses + wins (+6.8)"
+      ],
+      "penalties": [],
+      "rank": 7,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Energie Cottbus",
+      "away": "Holstein Kiel",
+      "market": "less than 4.5 cards",
+      "score": 126.36,
+      "confidence": 76.9,
+      "prediction": 97.17,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "4/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/6",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "home + away agreement (+9.8)",
+        "Team season rates estimate 4.60 total; supports Under 4.5 (+1.6)."
+      ],
+      "penalties": [],
+      "rank": 8,
+      "league": {
+        "id": 79,
+        "name": "2. Bundesliga"
+      }
+    },
+    {
+      "home": "Frosinone",
+      "away": "Lazio",
+      "market": "more than 2.5 goals",
+      "score": 125.49,
+      "confidence": 79.17,
+      "prediction": 99.35,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "9/10",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "7/9",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "8/10",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "home + away agreement (+11.9)",
+        "both teams first-score tendencies → over goals (+7.8)",
+        "both teams no-clean-sheet tendencies → over goals (+4.2)",
+        "Team season rates estimate 3.60 total; supports Over 2.5 (+23.7)."
+      ],
+      "penalties": [],
+      "rank": 9,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Frosinone",
+      "away": "Lazio",
+      "market": "more than 10.5 corners",
+      "score": 120.93,
+      "confidence": 87.95,
+      "prediction": 106.35,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 10.5 corners",
+          "value": "8/8",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 10.5 corners",
+          "value": "5/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+12.9)",
+        "Team season rates estimate 12.47 total; supports Over 10.5 (+24.0)."
+      ],
+      "penalties": [],
+      "rank": 10,
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      }
+    },
+    {
+      "home": "Kasımpaşa",
+      "away": "Fenerbahçe",
+      "market": "less than 4.5 cards",
+      "score": 120.26,
+      "confidence": 71.97,
+      "prediction": 86.55,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "4/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "5/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.1)",
+        "home + away agreement (+9.8)",
+        "Team season rates estimate 4.53 total; supports Under 4.5 (+3.1)."
+      ],
+      "penalties": [],
+      "rank": 11,
+      "league": {
+        "id": 203,
+        "name": "Süper Lig"
+      }
+    },
+    {
+      "home": "Kasımpaşa",
+      "away": "Fenerbahçe",
+      "market": "Fenerbahçe no losses",
+      "score": 117.54,
+      "confidence": 90.13,
+      "prediction": 105.94,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "8",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "15",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+21.5)"
+      ],
+      "penalties": [],
+      "rank": 12,
+      "league": {
+        "id": 203,
+        "name": "Süper Lig"
+      }
+    },
+    {
+      "home": "Farul Constanta",
+      "away": "Arges Pitesti",
+      "market": "less than 4.5 cards",
+      "score": 116.25,
+      "confidence": 88.87,
+      "prediction": 103.31,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+19.4)",
+        "Team season rates estimate 4.25 total; supports Under 4.5 (+9.7)."
+      ],
+      "penalties": [],
+      "rank": 13,
+      "league": {
+        "id": 283,
+        "name": "Liga I"
+      }
+    },
+    {
+      "home": "CFR 1907 Cluj",
+      "away": "Corvinul Hunedoara",
+      "market": "less than 4.5 cards",
+      "score": 106.43,
+      "confidence": 79.56,
+      "prediction": 84.68,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "5/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+9.4)",
+        "Team season rates estimate 3.79 total; supports Under 4.5 (+20.4)."
+      ],
+      "penalties": [],
+      "rank": 14,
+      "league": {
+        "id": 283,
+        "name": "Liga I"
+      }
+    },
+    {
+      "home": "Farul Constanta",
+      "away": "Arges Pitesti",
+      "market": "less than 10.5 corners",
+      "score": 105.98,
+      "confidence": 78.57,
+      "prediction": 83.27,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "4/5",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "Team season rates estimate 9.12 total; supports Under 10.5 (+23.0)."
+      ],
+      "penalties": [],
+      "rank": 15,
+      "league": {
+        "id": 283,
+        "name": "Liga I"
+      }
+    },
+    {
+      "home": "Nimes",
+      "away": "Cannes",
+      "market": "less than 4.5 cards",
+      "score": 103.46,
+      "confidence": 89.68,
+      "prediction": 92.78,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/6",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+13.8)"
+      ],
+      "penalties": [],
+      "rank": 16,
+      "league": {
+        "id": 66,
+        "name": "Coupe de France"
+      }
+    },
+    {
+      "home": "Bayonne",
+      "away": "Angers",
+      "market": "less than 4.5 cards",
+      "score": 101.89,
+      "confidence": 86.79,
+      "prediction": 88.42,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "8/9",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+13.4)"
+      ],
+      "penalties": [],
+      "rank": 17,
+      "league": {
+        "id": 66,
+        "name": "Coupe de France"
+      }
+    },
+    {
+      "home": "Clermont Foot",
+      "away": "RED Star FC 93",
+      "market": "RED Star FC 93 first to score",
+      "score": 101.03,
+      "confidence": 78.57,
+      "prediction": 79.38,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "5/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "4/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "First half winner",
+          "value": "4/5",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "opponent no clean sheet supports scoring first (+11.7)",
+        "first to score + first-half winner (+6.4)"
+      ],
+      "penalties": [],
+      "rank": 18,
+      "league": {
+        "id": 66,
+        "name": "Coupe de France"
+      }
+    },
+    {
+      "home": "1. FC Nürnberg",
+      "away": "VfL Osnabrück",
+      "market": "both teams scoring",
+      "score": 100.89,
+      "confidence": 74.7,
+      "prediction": 75.37,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "6/7",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "4",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "9",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "both teams no clean sheet → BTTS (+21.1)"
+      ],
+      "penalties": [],
+      "rank": 19,
+      "league": {
+        "id": 79,
+        "name": "2. Bundesliga"
+      }
+    },
+    {
+      "home": "Bayern München",
+      "away": "Werder Bremen",
+      "market": "more than 2.5 goals",
+      "score": 95.89,
+      "confidence": 78.38,
+      "prediction": 75.16,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "8/10",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "8/9",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+17.9)",
+        "Team season rates estimate 3.58 total; supports Over 2.5 (+23.2)."
+      ],
+      "penalties": [
+        "head2head underlying-event conflict: No goals conceded 4 (home) (-21.1)"
+      ],
+      "rank": 20,
+      "league": {
+        "id": 78,
+        "name": "Bundesliga"
+      }
+    },
+    {
+      "home": "Stade Bordelais",
+      "away": "Lorient",
+      "market": "less than 4.5 cards",
+      "score": 95.83,
+      "confidence": 84.94,
+      "prediction": 81.4,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/7",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+11.9)"
+      ],
+      "penalties": [],
+      "rank": 21,
+      "league": {
+        "id": 66,
+        "name": "Coupe de France"
+      }
+    },
+    {
+      "home": "Farul Constanta",
+      "away": "Arges Pitesti",
+      "market": "less than 2.5 goals",
+      "score": 93.5,
+      "confidence": 78.57,
+      "prediction": 73.46,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 2.5 goals",
+          "value": "5/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 2.5 goals",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "Team season rates estimate 2.33 total; supports Under 2.5 (+10.6)."
+      ],
+      "penalties": [],
+      "rank": 22,
+      "league": {
+        "id": 283,
+        "name": "Liga I"
+      }
+    },
+    {
+      "home": "Nimes",
+      "away": "Cannes",
+      "market": "Nimes no losses",
+      "score": 90.57,
+      "confidence": 82.28,
+      "prediction": 74.52,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "8",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "4",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+15.9)"
+      ],
+      "penalties": [],
+      "rank": 23,
+      "league": {
+        "id": 66,
+        "name": "Coupe de France"
+      }
+    },
+    {
+      "home": "Energie Cottbus",
+      "away": "Holstein Kiel",
+      "market": "more than 2.5 goals",
+      "score": 85.71,
+      "confidence": 76.41,
+      "prediction": 65.49,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "5/6",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "6/7",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+10.9)",
+        "Team season rates estimate 2.90 total; supports Over 2.5 (+6.5)."
+      ],
+      "penalties": [],
+      "rank": 24,
+      "league": {
+        "id": 79,
+        "name": "2. Bundesliga"
+      }
+    },
+    {
+      "home": "Clermont Foot",
+      "away": "RED Star FC 93",
+      "market": "less than 10.5 corners",
+      "score": 82.94,
+      "confidence": 78.57,
+      "prediction": 65.17,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "4/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)"
+      ],
+      "penalties": [],
+      "rank": 25,
+      "league": {
+        "id": 66,
+        "name": "Coupe de France"
+      }
+    },
+    {
+      "home": "Hellas Verona",
+      "away": "Cremonese",
+      "market": "Cremonese no losses",
+      "score": 82.67,
+      "confidence": 78.69,
+      "prediction": 65.05,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "4",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+15.9)"
+      ],
+      "penalties": [],
+      "rank": 26,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Telstar",
+      "away": "Willem II",
+      "market": "less than 10.5 corners",
+      "score": 80.65,
+      "confidence": 87.5,
+      "prediction": 70.57,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "6/6",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "Team season rates estimate 7.88 total; supports Under 10.5 (+39.4)."
+      ],
+      "penalties": [],
+      "rank": 27,
+      "league": {
+        "id": 88,
+        "name": "Eredivisie"
+      }
+    }
+  ],
+  "worth_watching": {
+    "Reims - Rouen": {
+      "league": {
+        "id": 66,
+        "name": "Coupe de France"
+      },
+      "odds": {
+        "home_win": 1.65,
+        "draw": 3.4,
+        "away_win": 4.75
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "insufficient_data",
+        "red_card_probability": "insufficient_data",
+        "high_yellow_card_tendency": null
+      }
+    },
+    "Frosinone - Lazio": {
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      },
+      "odds": {
+        "home_win": 2.9,
+        "draw": 4.0,
+        "away_win": 2.15
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "medium",
+        "red_card_probability": "high",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Lecce - Inter": {
+      "league": {
+        "id": 135,
+        "name": "Serie A"
+      },
+      "odds": {
+        "home_win": 9.0,
+        "draw": 6.0,
+        "away_win": 1.29
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "medium",
+        "red_card_probability": "high",
+        "high_yellow_card_tendency": false
+      }
+    }
+  },
+  "ai_pick": "### Lecce - Inter\n\n1. Less than 4.5 cards  \n2. Inter first to score  \n\n### Telstar - Willem II\n\n3. Less than 4.5 cards  \n\n### Frosinone - Lazio\n\n4. Lazio no losses  \n5. More than 10.5 corners  \n6. More than 2.5 goals  \n\n### Farul Constanta - Arges Pitesti\n\n7. Less than 4.5 cards  \n8. Less than 2.5 goals  \n9. Less than 10.5 corners  \n\n### Kasımpaşa - Fenerbahçe\n\n10. Less than 10.5 corners"
+}

@@ -1,6 +1,10 @@
 {
   "reports": [
     {
+      "date": "20261218",
+      "report": "data/reports/20261218.json"
+    },
+    {
       "date": "20261217",
       "report": "data/reports/20261217.json"
     },
@@ -15,10 +19,6 @@
     {
       "date": "20261214",
       "report": "data/reports/20261214.json"
-    },
-    {
-      "date": "20261213",
-      "report": "data/reports/20261213.json"
     }
   ]
 }
