@@ -7,6 +7,10 @@
     {
       "date": "20261227",
       "report": "data/reports/20261227.json"
+    },
+    {
+      "date": "20261226",
+      "report": "data/reports/20261226.json"
     }
   ]
 }
