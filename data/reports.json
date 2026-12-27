@@ -1,24 +1,12 @@
 {
   "reports": [
     {
-      "date": "20261221",
-      "report": "data/reports/20261221.json"
+      "date": "20261228",
+      "report": "data/reports/20261228.json"
     },
     {
-      "date": "20261220",
-      "report": "data/reports/20261220.json"
-    },
-    {
-      "date": "20261219",
-      "report": "data/reports/20261219.json"
-    },
-    {
-      "date": "20261218",
-      "report": "data/reports/20261218.json"
-    },
-    {
-      "date": "20261217",
-      "report": "data/reports/20261217.json"
+      "date": "20261227",
+      "report": "data/reports/20261227.json"
     }
   ]
 }

@@ -1,0 +1,754 @@
+{
+  "date": "20261227",
+  "predictions": [
+    {
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "both teams scoring",
+      "score": 187.48,
+      "confidence": 82.91,
+      "prediction": 155.45,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "8/8",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "5/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "8",
+          "team": "away"
+        },
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "6/6",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "5/5",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "home + away agreement (+14.0)",
+        "both teams no clean sheet → BTTS (+28.7)",
+        "both teams first to score patterns → BTTS (+8.4)"
+      ],
+      "penalties": [],
+      "rank": 1,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Coventry",
+      "away": "Chelsea",
+      "market": "more than 2.5 goals",
+      "score": 146.51,
+      "confidence": 73.33,
+      "prediction": 107.43,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "6/8",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "5/6",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "8/10",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "home + away agreement (+10.4)",
+        "Team season rates estimate 3.44 total; supports Over 2.5 (+20.1)."
+      ],
+      "penalties": [],
+      "rank": 2,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Sudtirol",
+      "away": "Carrarese",
+      "market": "less than 2.5 goals",
+      "score": 140.18,
+      "confidence": 75.55,
+      "prediction": 105.91,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 2.5 goals",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 2.5 goals",
+          "value": "6/8",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 2.5 goals",
+          "value": "4/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "home + away agreement (+10.4)",
+        "Team season rates estimate 2.17 total; supports Under 2.5 (+15.8)."
+      ],
+      "penalties": [],
+      "rank": 3,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "market": "both teams scoring",
+      "score": 120.35,
+      "confidence": 74.44,
+      "prediction": 89.59,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "5/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.1)",
+        "home + away agreement (+9.8)"
+      ],
+      "penalties": [],
+      "rank": 4,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "market": "less than 10.5 corners",
+      "score": 115.78,
+      "confidence": 89.92,
+      "prediction": 104.11,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "7/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "9/9",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+14.5)",
+        "Team season rates estimate 9.94 total; supports Under 10.5 (+10.9)."
+      ],
+      "penalties": [],
+      "rank": 5,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "more than 2.5 goals",
+      "score": 114.31,
+      "confidence": 75.26,
+      "prediction": 86.03,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "5/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "8",
+          "team": "away"
+        },
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "6/6",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "5/5",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.1)",
+        "both teams no-clean-sheet tendencies → over goals (+10.0)",
+        "both teams first-score tendencies → over goals (+5.9)",
+        "Team season rates estimate 3.19 total; supports Over 2.5 (+14.1)."
+      ],
+      "penalties": [],
+      "rank": 6,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Sudtirol",
+      "away": "Carrarese",
+      "market": "less than 10.5 corners",
+      "score": 107.57,
+      "confidence": 68.98,
+      "prediction": 74.19,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "4/5",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+9.4)",
+        "Team season rates estimate 7.78 total; supports Under 10.5 (+40.5)."
+      ],
+      "penalties": [],
+      "rank": 7,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "market": "Manchester United no clean sheet",
+      "score": 103.66,
+      "confidence": 86.71,
+      "prediction": 89.89,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "19",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "4",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+15.9)"
+      ],
+      "penalties": [],
+      "rank": 8,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Mantova",
+      "away": "Padova",
+      "market": "Mantova first to score",
+      "score": 96.28,
+      "confidence": 70.78,
+      "prediction": 68.15,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "5/7",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "5/6",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "First to concede",
+          "value": "5/7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "6",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.1)",
+        "first to score + opponent first to concede (+14.1)",
+        "opponent no clean sheet supports scoring first (+7.1)"
+      ],
+      "penalties": [],
+      "rank": 9,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Arezzo",
+      "away": "Vicenza Virtus",
+      "market": "less than 10.5 corners",
+      "score": 94.17,
+      "confidence": 70.96,
+      "prediction": 66.83,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "5/7",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "8/10",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "home + away agreement (+9.4)",
+        "Team season rates estimate 9.28 total; supports Under 10.5 (+20.7)."
+      ],
+      "penalties": [],
+      "rank": 10,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Mantova",
+      "away": "Padova",
+      "market": "both teams scoring",
+      "score": 94.03,
+      "confidence": 72.11,
+      "prediction": 67.81,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "7/9",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "4",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "6",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "home + away agreement (+9.8)",
+        "both teams no clean sheet → BTTS (+21.1)"
+      ],
+      "penalties": [],
+      "rank": 11,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Catanzaro",
+      "away": "Empoli",
+      "market": "Catanzaro no clean sheet",
+      "score": 93.77,
+      "confidence": 84.12,
+      "prediction": 78.88,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "14",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+13.9)"
+      ],
+      "penalties": [],
+      "rank": 12,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Coventry",
+      "away": "Chelsea",
+      "market": "less than 4.5 cards",
+      "score": 92.14,
+      "confidence": 89.68,
+      "prediction": 82.63,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "10/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "6/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+20.6)",
+        "Team season rates estimate 3.50 total; supports Under 4.5 (+27.1).",
+        "Referee averages below 4 cards/game; supports Under 4.5 (+3.9)."
+      ],
+      "penalties": [
+        "general direct conflict: More than 4.5 cards 4/5 (away) (-49.1)"
+      ],
+      "rank": 13,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Manchester United",
+      "away": "Nottingham Forest",
+      "market": "more than 2.5 goals",
+      "score": 91.82,
+      "confidence": 75.26,
+      "prediction": 69.1,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "5/7",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+14.1)",
+        "Team season rates estimate 2.94 total; supports Over 2.5 (+7.5)."
+      ],
+      "penalties": [],
+      "rank": 14,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Mantova",
+      "away": "Padova",
+      "market": "Mantova no losses",
+      "score": 90.3,
+      "confidence": 80.1,
+      "prediction": 72.32,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "6",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "4",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Wins",
+          "value": "3",
+          "team": "home"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+15.9)",
+        "no losses + wins (+4.6)"
+      ],
+      "penalties": [],
+      "rank": 15,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Sudtirol",
+      "away": "Carrarese",
+      "market": "Carrarese no losses",
+      "score": 88.28,
+      "confidence": 81.28,
+      "prediction": 71.75,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "No losses",
+          "value": "7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "No losses",
+          "value": "4",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+15.9)"
+      ],
+      "penalties": [],
+      "rank": 16,
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      }
+    },
+    {
+      "home": "Genk",
+      "away": "Lommel United",
+      "market": "less than 4.5 cards",
+      "score": 81.76,
+      "confidence": 83.33,
+      "prediction": 68.14,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "9/10",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "Team season rates estimate 3.00 total; supports Under 4.5 (+37.8).",
+        "Referee averages below 4 cards/game; supports Under 4.5 (+2.0)."
+      ],
+      "penalties": [],
+      "rank": 17,
+      "league": {
+        "id": 144,
+        "name": "Jupiler Pro League"
+      }
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Arsenal",
+      "market": "less than 10.5 corners",
+      "score": 79.92,
+      "confidence": 87.5,
+      "prediction": 69.93,
+      "evidence": [
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "6/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "Team season rates estimate 7.94 total; supports Under 10.5 (+38.6)."
+      ],
+      "penalties": [],
+      "rank": 18,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    }
+  ],
+  "worth_watching": {
+    "Catanzaro - Empoli": {
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      },
+      "odds": {
+        "home_win": 1.71,
+        "draw": 3.8,
+        "away_win": 4.5
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "medium",
+        "red_card_probability": "high",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Mantova - Padova": {
+      "league": {
+        "id": 136,
+        "name": "Serie B"
+      },
+      "odds": {
+        "home_win": 1.41,
+        "draw": 4.5,
+        "away_win": 7.0
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "medium",
+        "red_card_probability": "low",
+        "high_yellow_card_tendency": false
+      }
+    },
+    "Gent - Antwerp": {
+      "league": {
+        "id": 144,
+        "name": "Jupiler Pro League"
+      },
+      "odds": {
+        "home_win": 1.62,
+        "draw": 4.0,
+        "away_win": 4.75
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "medium",
+        "red_card_probability": "medium",
+        "high_yellow_card_tendency": false
+      }
+    }
+  },
+  "ai_pick": "### Crystal Palace - Arsenal\n\n1. Both teams scoring  \n2. More than 2.5 goals  \n\n### Coventry - Chelsea\n\n3. More than 2.5 goals  \n\n### Sudtirol - Carrarese\n\n4. Less than 2.5 goals  \n5. Less than 10.5 corners  \n\n### Manchester United - Nottingham Forest\n\n6. Less than 10.5 corners  \n7. Both teams scoring  \n\n### Mantova - Padova\n\n8. Mantova first to score  \n9. Both teams scoring  \n\n### Arezzo - Vicenza Virtus\n\n10. Less than 10.5 corners"
+}

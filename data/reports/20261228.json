@@ -1,0 +1,190 @@
+{
+  "date": "20261228",
+  "predictions": [
+    {
+      "home": "GIL Vicente",
+      "away": "Arouca",
+      "market": "both teams scoring",
+      "score": 106.35,
+      "confidence": 78.57,
+      "prediction": 83.56,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "4/5",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Both teams scoring",
+          "value": "5/5",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "19",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "5",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+14.7)",
+        "both teams no clean sheet → BTTS (+23.4)"
+      ],
+      "penalties": [],
+      "rank": 1,
+      "league": {
+        "id": 94,
+        "name": "Primeira Liga"
+      }
+    },
+    {
+      "home": "Maritimo",
+      "away": "SC Braga",
+      "market": "both teams scoring",
+      "score": 105.82,
+      "confidence": 80.27,
+      "prediction": 84.94,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "5/5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Both teams scoring",
+          "value": "5/6",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "5",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "6",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "home + away agreement (+10.9)",
+        "both teams no clean sheet → BTTS (+23.4)"
+      ],
+      "penalties": [],
+      "rank": 2,
+      "league": {
+        "id": 94,
+        "name": "Primeira Liga"
+      }
+    },
+    {
+      "home": "FC Porto",
+      "away": "Nacional",
+      "market": "FC Porto first to score",
+      "score": 98.87,
+      "confidence": 75.0,
+      "prediction": 74.15,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "First to score",
+          "value": "8/10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "8/10",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+17.9)",
+        "opponent no clean sheet supports scoring first (+9.3)"
+      ],
+      "penalties": [],
+      "rank": 3,
+      "league": {
+        "id": 94,
+        "name": "Primeira Liga"
+      }
+    },
+    {
+      "home": "GIL Vicente",
+      "away": "Arouca",
+      "market": "GIL Vicente no clean sheet",
+      "score": 70.09,
+      "confidence": 94.11,
+      "prediction": 65.96,
+      "evidence": [
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "19",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "9/10",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "opponent first to score supports no clean sheet (+14.0)"
+      ],
+      "penalties": [],
+      "rank": 4,
+      "league": {
+        "id": 94,
+        "name": "Primeira Liga"
+      }
+    }
+  ],
+  "worth_watching": {
+    "GIL Vicente - Arouca": {
+      "league": {
+        "id": 94,
+        "name": "Primeira Liga"
+      },
+      "odds": {
+        "home_win": 2.01,
+        "draw": 3.4,
+        "away_win": 3.6
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "medium",
+        "red_card_probability": "high",
+        "high_yellow_card_tendency": false
+      }
+    }
+  },
+  "ai_pick": "### GIL Vicente - Arouca\n\n1. Both teams scoring\n\n### Maritimo - SC Braga\n\n2. Both teams scoring\n\n### FC Porto - Nacional\n\n3. FC Porto first to score"
+}
