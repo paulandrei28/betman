@@ -1,0 +1,254 @@
+{
+  "date": "20261230",
+  "predictions": [
+    {
+      "home": "Coventry",
+      "away": "Brentford",
+      "market": "less than 4.5 cards",
+      "score": 187.93,
+      "confidence": 82.84,
+      "prediction": 155.68,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "9/10",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "6/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+20.6)",
+        "home + away agreement (+11.9)",
+        "Team season rates estimate 3.06 total; supports Under 4.5 (+36.6)."
+      ],
+      "penalties": [],
+      "rank": 1,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Newcastle",
+      "away": "Nottingham Forest",
+      "market": "less than 10.5 corners",
+      "score": 163.69,
+      "confidence": 79.98,
+      "prediction": 130.93,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "7/9",
+          "team": "home"
+        },
+        {
+          "section": "general",
+          "name": "Less than 10.5 corners",
+          "value": "10/10",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 10.5 corners",
+          "value": "5/6",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+16.4)",
+        "home + away agreement (+11.2)",
+        "Team season rates estimate 9.24 total; supports Under 10.5 (+21.3)."
+      ],
+      "penalties": [],
+      "rank": 2,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Fulham",
+      "away": "Arsenal",
+      "market": "Fulham no clean sheet",
+      "score": 136.72,
+      "confidence": 92.06,
+      "prediction": 125.87,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "10",
+          "team": "home"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "20",
+          "team": "home"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "4/5",
+          "team": "away"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+23.4)",
+        "opponent first to score supports no clean sheet (+9.8)"
+      ],
+      "penalties": [],
+      "rank": 3,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Newcastle",
+      "away": "Nottingham Forest",
+      "market": "Nottingham Forest no clean sheet",
+      "score": 104.15,
+      "confidence": 84.43,
+      "prediction": 87.94,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Without clean sheet",
+          "value": "3",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Without clean sheet",
+          "value": "15",
+          "team": "away"
+        }
+      ],
+      "supporting_evidence": [
+        {
+          "section": "head2head",
+          "name": "First to score",
+          "value": "5/7",
+          "team": "home"
+        }
+      ],
+      "bonuses": [
+        "general + H2H agreement (+13.9)",
+        "opponent first to score supports no clean sheet (+9.4)"
+      ],
+      "penalties": [],
+      "rank": 4,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "market": "less than 4.5 cards",
+      "score": 98.18,
+      "confidence": 75.2,
+      "prediction": 73.83,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "Less than 4.5 cards",
+          "value": "6/7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "Less than 4.5 cards",
+          "value": "7/9",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+16.8)",
+        "Team season rates estimate 4.35 total; supports Under 4.5 (+7.2).",
+        "Referee averages below 4 cards/game; supports Under 4.5 (+5.0)."
+      ],
+      "penalties": [],
+      "rank": 5,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    },
+    {
+      "home": "Ipswich",
+      "away": "Chelsea",
+      "market": "more than 2.5 goals",
+      "score": 86.92,
+      "confidence": 75.2,
+      "prediction": 65.36,
+      "evidence": [
+        {
+          "section": "general",
+          "name": "More than 2.5 goals",
+          "value": "6/7",
+          "team": "away"
+        },
+        {
+          "section": "head2head",
+          "name": "More than 2.5 goals",
+          "value": "7/9",
+          "team": "both"
+        }
+      ],
+      "supporting_evidence": [],
+      "bonuses": [
+        "general + H2H agreement (+16.8)",
+        "Team season rates estimate 3.41 total; supports Over 2.5 (+19.5)."
+      ],
+      "penalties": [
+        "general underlying-event conflict: No goals scored 3 (home) (-18.5)"
+      ],
+      "rank": 6,
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      }
+    }
+  ],
+  "worth_watching": {
+    "Manchester United - Sunderland": {
+      "league": {
+        "id": 39,
+        "name": "Premier League"
+      },
+      "odds": {
+        "home_win": 1.6,
+        "draw": 4.33,
+        "away_win": 5.25
+      },
+      "derby": false,
+      "stats": {
+        "penalty_probability": "medium",
+        "red_card_probability": "medium",
+        "high_yellow_card_tendency": false
+      }
+    }
+  },
+  "ai_pick": "### Coventry - Brentford\n\n1. Less than 4.5 cards\n\n### Newcastle - Nottingham Forest\n\n2. Less than 10.5 corners\n\n3. Nottingham Forest no clean sheet\n\n### Fulham - Arsenal\n\n4. Fulham no clean sheet\n\n### Crystal Palace - Bournemouth\n\n5. Less than 4.5 cards"
+}
